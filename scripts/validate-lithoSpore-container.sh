@@ -26,7 +26,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 REPO_ROOT="$(dirname "$SCRIPT_DIR")"
-LITHO_ROOT="${LITHO_ROOT:-$(realpath "$REPO_ROOT/../../gardens/lithoSpore")}"
+LITHO_ROOT="${LITHO_ROOT:-$(realpath "$REPO_ROOT/../../ecoPrimals/loamSpine/ingested/lithoSpore")}"
 TARBALL="${TARBALL:-}"
 RESULTS_DIR="${RESULTS_DIR:-/tmp/lithoSpore-container-results}"
 CONTAINER_NAME="lithoSpore-validate-$$"

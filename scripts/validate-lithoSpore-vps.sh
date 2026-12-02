@@ -25,7 +25,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 REPO_ROOT="$(dirname "$SCRIPT_DIR")"
-LITHO_ROOT="${LITHO_ROOT:-$(realpath "$REPO_ROOT/../../gardens/lithoSpore")}"
+LITHO_ROOT="${LITHO_ROOT:-$(realpath "$REPO_ROOT/../../ecoPrimals/loamSpine/ingested/lithoSpore")}"
 TARBALL="${TARBALL:-/tmp/lithoSpore-usb.tar.gz}"
 KEEP_VM=false
 RESULTS_DIR="${RESULTS_DIR:-/tmp/lithoSpore-vps-results}"
